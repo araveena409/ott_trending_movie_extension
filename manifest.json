@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "OTT Trending Movies",
+  "version": "1.0",
+  "description": "Shows the top 3 trending movies on OTT platforms with fetch logs.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ]
+}

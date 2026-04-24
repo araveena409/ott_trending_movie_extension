@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "180",
+    "platform": "Netflix",
+    "genre": "Drama/Thriller",
+    "rating": "8.5"
+  },
+  {
+    "id": 2,
+    "title": "Roommates",
+    "platform": "Netflix",
+    "genre": "Comedy/Drama",
+    "rating": "7.9"
+  },
+  {
+    "id": 3,
+    "title": "Thrash",
+    "platform": "Netflix",
+    "genre": "Action/Disaster",
+    "rating": "8.2"
+  }
+]
